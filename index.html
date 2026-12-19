@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="description" content="Galaxy of Talent · AI 模型秀场与综合排行榜 · AI Model Runway and Rankings"><title>Galaxy of Talent</title>
+<meta name="theme-color" content="#0c0b09"><link rel="stylesheet" href="style.css"><link rel="preload" as="image" href="0.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20fill%3D%22none%22%20stroke%3D%22%23efce86%22%20aria-hidden%3D%22true%22%3E%3Cpath%20d%3D%22M32%202%2059%2056%2032%2043%205%2056Z%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20fill%3D%22%23efce86%22%20d%3D%22M32%2015Q32%2034%2056%2035Q33%2036%2032%2057Q31%2036%208%2035Q31%2034%2032%2015%22%2F%3E%3C%2Fsvg%3E"></head><body>
+<header>
+<a class="logo" href="#show"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" aria-hidden="true"><path d="M32 2 59 56 32 43 5 56Z" stroke-width="3"/><path fill="currentColor" d="M32 15Q32 34 56 35Q33 36 32 57Q31 36 8 35Q31 34 32 15"/></svg><span>Galaxy of Talent</span></a>
+<nav><a href="#show" id="showLink"></a><a href="#rank" id="rankLink"></a></nav>
+<div class="sound-lang"><button id="music" type="button" aria-label="播放音乐" aria-pressed="false"><span aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></button><div class="languages"><button id="zh">中文</button><button id="en">EN</button></div></div>
+</header>
+<canvas id="galaxy" aria-hidden="true"></canvas><main id="show">
+<div class="orbit"></div><div class="floor"></div>
+<div id="stage"></div>
+<section id="caption"><div class="kicker">AI MODEL RUNWAY <i></i> 2026.12</div>
+<h1></h1><p></p><button id="details"></button></section>
+<footer><div id="strip"></div><div id="player"><button id="prev"></button><button id="auto"></button><button id="next"></button></div></footer>
+</main>
+<main id="rank" hidden><section class="sheet"></section></main>
+<dialog id="viewer">
+<div class="toolbar"><b></b><button id="info" aria-controls="panel"></button><button id="close">×</button></div>
+<div class="content"><div class="screen"><video controls playsinline preload="metadata"></video><img id="portrait" alt=""></div>
+<aside id="panel"><article></article></aside></div>
+</dialog><audio data-score preload="none" src="starry-winter.mp3"></audio><audio data-score preload="none" src="starry-winter.mp3"></audio><script src="app.js"></script><script src="music.js"></script><script src="sky.js"></script></body></html>
+
+
